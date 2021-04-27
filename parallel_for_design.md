@@ -93,7 +93,7 @@ static void parallel_for_seize(size_t start, size_t end, Callable func)
 
 这里做了简单的对比实验，分别用tbb::parallel_for、方案一和方案二测试对比渲染的时间，结果如下图所示：
 
-![](https://github.com/ZeusYang/Aurora/blob/master/images/wiki/paralle_for_test.jpg)
+![](https://github.com/ZeusYang/Aurora/blob/master/images/wiki/parallel_for_test.jpg)
 
 可以看到方案一设置比tbb的还要快一点点，当然这是因为tbb的任务自动划分并非此应用场景下的最优。方案一明显慢于方案二，这里只是简单地测试了一下，场景更复杂、采样数量更多时他们的差距会更大！
 
