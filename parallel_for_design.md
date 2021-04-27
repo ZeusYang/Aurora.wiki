@@ -95,5 +95,10 @@ static void parallel_for_seize(size_t start, size_t end, Callable func)
 
 ![](https://github.com/ZeusYang/Aurora/blob/master/images/wiki/parallel_for_test.jpg)
 
-可以看到方案一设置比tbb的还要快一点点，当然这是因为tbb的任务自动划分并非此应用场景下的最优。方案一明显慢于方案二，这里只是简单地测试了一下，场景更复杂、采样数量更多时他们的差距会更大！
+可以看到方案一设置比tbb的还要快一点点，当然这是因为tbb的任务自动划分并非此应用场景下的最优。方案一明显慢于方案二，这里只是简单地测试了一下，场景更复杂、采样数量更多时他们的差距会更大！最后贴一下没有多线程加速的时间耗费：
+
+![](https://github.com/ZeusYang/Aurora/blob/master/images/wiki/serial_for_test.jpg)
+
+测试的电脑为本人的渣渣笔记本，cpu为i5-8265U（4核8线程），加速前后的时间比接近`1:4`，非常接近理想的最大加速比！
+
 
